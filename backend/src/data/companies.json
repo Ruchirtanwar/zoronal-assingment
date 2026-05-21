@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1",
+    "name": "Graffersid Web and App Development",
+    "location": "816, Shekhar Central, Manorama Ganj, AB road, New Palasia, Indore (M.P.)",
+    "city": "Indore",
+    "foundedOn": "2016-01-01",
+    "logoBgColor": "#3b3e66",
+    "logoType": "g-clock",
+    "rating": 4.5,
+    "reviewCount": 41
+  },
+  {
+    "id": "2",
+    "name": "Code Tech Company",
+    "location": "414, Kanha Appartment, Bhawarkua, Indore (M.P.)",
+    "city": "Indore",
+    "foundedOn": "2016-01-01",
+    "logoBgColor": "#2d6a4f",
+    "logoType": "code-tags",
+    "rating": 3.8,
+    "reviewCount": 5
+  },
+  {
+    "id": "3",
+    "name": "Innogent Pvt. Ltd.",
+    "location": "910, Shekhar Central, Manorama Ganj, AB road, New Palasia, Indore (M.P.)",
+    "city": "Indore",
+    "foundedOn": "2016-01-01",
+    "logoBgColor": "#d97706",
+    "logoType": "bulb",
+    "rating": 4.5,
+    "reviewCount": 2
+  },
+  {
+    "id": "4",
+    "name": "Pixel Web and App Development",
+    "location": "410, Bansi Trade Center, Indore (M.P.)",
+    "city": "Indore",
+    "foundedOn": "2016-01-01",
+    "logoBgColor": "#3b82f6",
+    "logoType": "pixel-p",
+    "rating": 4.5,
+    "reviewCount": 5
+  }
+]

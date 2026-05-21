@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1",
+    "companyId": "1",
+    "fullName": "Jorgue Watson",
+    "subject": "Exceptional web and app development services",
+    "reviewText": "Graffersid one of the best Company dolor sit amet, consectetur adipiscing elit. Congue netus feugiat elit suspendisse commodo. Pellentesque risus suspendisse mollis et massa. Ultrices ac at nibh et. Aliquam aliquam ultricies ac pulvinar eleifend duis. Eget congue fringilla quam ut mattis tortor posuere semper ac. Sem egestas vestibulum faucibus montes. Gravida sit non arcu consequat.",
+    "rating": 5,
+    "date": "2022-01-01T14:33:00.000Z"
+  },
+  {
+    "id": "2",
+    "companyId": "1",
+    "fullName": "Jenny kole",
+    "subject": "Great support and communication",
+    "reviewText": "Graffersid one of the best Company dolor sit amet, consectetur adipiscing elit. Congue netus feugiat elit suspendisse commodo. Pellentesque risus suspendisse mollis et massa. Ultrices ac at nibh et.",
+    "rating": 4,
+    "date": "2022-01-12T15:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "companyId": "1",
+    "fullName": "Ayush Patel",
+    "subject": "Best App Development",
+    "reviewText": "Graffersid one of the best Company in App Development",
+    "rating": 3,
+    "date": "2022-01-12T16:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "companyId": "1",
+    "fullName": "Sarah Conner",
+    "subject": "Highly professional team",
+    "reviewText": "Very professional developers and quick turnaround time. Highly recommended for complex projects.",
+    "rating": 5,
+    "date": "2022-02-15T09:30:00.000Z"
+  },
+  {
+    "id": "5",
+    "companyId": "1",
+    "fullName": "Michael Scott",
+    "subject": "Good overall experience",
+    "reviewText": "Had some minor delays but the quality of work was outstanding. Will work with them again.",
+    "rating": 4,
+    "date": "2022-03-20T11:45:00.000Z"
+  },
+  {
+    "id": "6",
+    "companyId": "2",
+    "fullName": "John Doe",
+    "subject": "Solid technical execution",
+    "reviewText": "Code Tech delivered high quality clean code matching all specifications perfectly.",
+    "rating": 5,
+    "date": "2022-04-05T10:00:00.000Z"
+  },
+  {
+    "id": "7",
+    "companyId": "2",
+    "fullName": "Alice Smith",
+    "subject": "Decent agency",
+    "reviewText": "Satisfactory outcomes and friendly programmers.",
+    "rating": 4,
+    "date": "2022-05-18T14:15:00.000Z"
+  },
+  {
+    "id": "8",
+    "companyId": "3",
+    "fullName": "Robert Downey",
+    "subject": "Innovating solutions",
+    "reviewText": "Innogent provides top-tier research-backed development and design. Extremely competent crew.",
+    "rating": 5,
+    "date": "2022-06-01T16:30:00.000Z"
+  },
+  {
+    "id": "9",
+    "companyId": "3",
+    "fullName": "Bruce Banner",
+    "subject": "Good work",
+    "reviewText": "Very stable builds, highly recommend their quality assurance process.",
+    "rating": 4,
+    "date": "2022-06-15T09:00:00.000Z"
+  },
+  {
+    "id": "10",
+    "companyId": "4",
+    "fullName": "Clint Barton",
+    "subject": "Pixel perfect designs",
+    "reviewText": "The designers at Pixel really understand aesthetics. The UI was gorgeous and very modern.",
+    "rating": 5,
+    "date": "2022-07-20T15:20:00.000Z"
+  },
+  {
+    "id": "11",
+    "companyId": "4",
+    "fullName": "Natasha Romanoff",
+    "subject": "Highly satisfactory",
+    "reviewText": "Polite project managers and robust web development practices.",
+    "rating": 4,
+    "date": "2022-08-05T11:10:00.000Z"
+  },
+  {
+    "id": "12",
+    "companyId": "2",
+    "fullName": "Tester Joe",
+    "subject": "Terrible service",
+    "reviewText": "It was not good at all, delayed delivery.",
+    "rating": 1,
+    "date": "2026-05-21T14:41:31.307Z"
+  }
+]
